@@ -1,0 +1,2 @@
+- [x] Tambahkan deskripsi planet Jupiter, Saturnus, Uranus, Neptunus ke data.json
+- [x] Tambahkan kartu planet untuk Jupiter, Saturnus, Uranus, Neptunus di index.html
